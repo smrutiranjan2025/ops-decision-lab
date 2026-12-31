@@ -42,7 +42,7 @@ Read the [one-page decision memo](docs/decision-memo.md).
 Needs Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/smrutiranjangoc/ops-decision-lab.git
+git clone https://github.com/smrutiranjan2025/ops-decision-lab.git
 cd ops-decision-lab
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
