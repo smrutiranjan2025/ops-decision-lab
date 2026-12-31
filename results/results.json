@@ -1,0 +1,97 @@
+{
+  "onboarding": {
+    "Today": {
+      "average_based_days": 33.4,
+      "simulated_mean_days": 33.40801325826508,
+      "p90_days": 43.49937340875979,
+      "on_time_pct": 35.21,
+      "days_saved": 0.0,
+      "break_even_budget": 0.0
+    },
+    "Document checklist": {
+      "average_based_days": 32.2,
+      "simulated_mean_days": 32.19003594311135,
+      "p90_days": 41.78421168906761,
+      "on_time_pct": 41.260000000000005,
+      "days_saved": 1.2179773151537319,
+      "break_even_budget": 14615.727781844782
+    },
+    "Parallel reviews": {
+      "average_based_days": 19.4,
+      "simulated_mean_days": 22.326185977588214,
+      "p90_days": 30.06187770274213,
+      "on_time_pct": 89.846,
+      "days_saved": 11.081827280676865,
+      "break_even_budget": 132981.9273681224
+    },
+    "Fast track (40%)": {
+      "average_based_days": 29.4,
+      "simulated_mean_days": 29.411204415565976,
+      "p90_days": 40.904929237232224,
+      "on_time_pct": 55.204,
+      "days_saved": 3.996808842699103,
+      "break_even_budget": 47961.706112389234
+    },
+    "All three": {
+      "average_based_days": 18.2,
+      "simulated_mean_days": 20.345494182211823,
+      "p90_days": 27.51740390437307,
+      "on_time_pct": 94.714,
+      "days_saved": 13.062519076053256,
+      "break_even_budget": 156750.22891263908
+    }
+  },
+  "parallel_by_variability": {
+    "0": {
+      "average_based_days": 19.4,
+      "simulated_mean_days": 19.40834,
+      "p90_days": 23.0,
+      "on_time_pct": 100.0
+    },
+    "0.3": {
+      "average_based_days": 19.4,
+      "simulated_mean_days": 20.765784611210055,
+      "p90_days": 26.11374619353976,
+      "on_time_pct": 98.988
+    },
+    "0.6": {
+      "average_based_days": 19.4,
+      "simulated_mean_days": 22.326185977588214,
+      "p90_days": 30.06187770274213,
+      "on_time_pct": 89.846
+    },
+    "1.0": {
+      "average_based_days": 19.4,
+      "simulated_mean_days": 24.31896181894161,
+      "p90_days": 36.59051520949565,
+      "on_time_pct": 76.59700000000001
+    }
+  },
+  "recommended_staff": 3,
+  "staffing": [
+    {
+      "staff": 1,
+      "mean_wait": 90.71051531350027,
+      "mean_wait_margin": 3.040036120937527,
+      "late_pct": 94.46050395146582,
+      "late_pct_upper": 94.89224274196071,
+      "formula_wait": null
+    },
+    {
+      "staff": 2,
+      "mean_wait": 2.934751277904634,
+      "mean_wait_margin": 0.14132388503037924,
+      "late_pct": 22.36517251218937,
+      "late_pct_upper": 23.32605959132128,
+      "formula_wait": 3.1999999999999997
+    },
+    {
+      "staff": 3,
+      "mean_wait": 0.41443775431394,
+      "mean_wait_margin": 0.023728662228463926,
+      "late_pct": 2.055754748582559,
+      "late_pct_upper": 2.284435221857949,
+      "formula_wait": 0.4338983050847457
+    }
+  ]
+}
